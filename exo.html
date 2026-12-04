@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="exo CSS.css"></>
+    <meta charset="UTF-8">
+    <title>Emprunt de livre</title>
+</head>
+<dody>
+    <header>
+        <h1>Emprunt de livre</h1>
+        <p>Bibliotheque - Yaounde</p>
+    </header>
+
+    <section>
+        <h2>Enregistrer un emprunt</h2>
+        <form>
+            <label>Nom de l'adherent :</label>
+        </form>
+          <input type="texte"placeholder="Ex: Marie Ngo" required>
+          <label>Numero d'adherent :</label>
+          <input type="texte"placeholder="Ex: ADH-001">
+          <label>Auteur :</label>
+          <input type="text"placeholder="Ex: Antoine de saint-6Exupery">
+          <label>Date d'emprunt :</label>
+          <input type="date">
+
+          <label>Date de retour :</label>
+          <input type="date">
+
+          <label>statut :</label>
+          <select>
+            <option>Emprunte</option>
+            <option>Retourne</option>
+            <option>En retard</option>
+          </select>
+
+          <button type="sub,it">Enregistre l'emprunt</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Liste des emprunts</h2>
+        <table>
+            <tr>
+
+                <th>adherent</th>
+                <th>Livre</th>
+                <th>Date emprunt</th>
+                <th>Date retour</th>
+                <th>Statut</th>
+                <th>Qction</th>
+            </tr>
+            <tr>
+                <td>Marie Ngo</td>
+                <td>Le petit prince</td>
+                <td>02/12/2026</td>
+                <td>09/12//2026</td>
+                <td>Emprunte</td>
+                <td><button>Retour</button><button>Supprimer</button></td>
+            </tr>
+            <tr>
+                <td>Paul Mbarga</td>
+                <td>Les miserable</td>
+                <td>28/11/2026</td>
+                <td>05/12/2026</td>
+                <td>En retard</td>
+                <td><button>Retour</button><button>Supprimer</button></td>
+            </tr>
+        </table>
+    </section>
+</dody>
+</html>
